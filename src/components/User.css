@@ -1,0 +1,35 @@
+/* User.css */
+
+.user-card {
+  width: 450px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.user-table th,
+.user-table td {
+  border: 1px solid #bbb;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.user-table th {
+  background: #f5f5f5;
+  font-weight: bold;
+}
+
+.user-table tr:nth-child(even) {
+  background: #fafafa;
+}
